@@ -1,0 +1,126 @@
+:root {
+    --primary-purple: #6B2D8F;
+    --accent-teal: #00BFA5;
+    --button-lime: #C0FF33;
+    --footer-dark: #2C1A4D;
+    --light-gray: #f5f5f5;
+    --white: #FFFFFF;
+}
+
+/* Base Styles [15] */
+body {
+    font-family: 'Sans-Serif', Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Navbar Layout using Flexbox [5, 14] */
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    background: var(--white);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.search-btn {
+    background-color: var(--button-lime);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+/* Hero Section with Flexbox [6, 7] */
+#hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/hero-bg.jpg');
+    background-size: cover;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+}
+
+#hero h1 { font-size: 48px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+
+.cta-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.cta-buttons button {
+    padding: 15px 30px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* About Section using CSS Grid [7, 14] */
+#about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 60px;
+    background-color: var(--light-gray);
+    align-items: center;
+}
+
+/* Courses Section using CSS Grid [9, 14] */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 40px;
+}
+
+.course-card {
+    background: var(--white);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer Section using CSS Grid [11, 12] */
+#main-footer {
+    background-color: var(--footer-dark);
+    color: var(--white);
+    padding: 60px 40px 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+/* Responsive Design [16, 17] */
+@media (max-width: 768px) {
+    #about, .course-grid, .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .nav-links { display: none; } /* Simplified for mobile */
+}
+
+/* Utility Classes [3, 15] */
+.accent-teal { color: var(--accent-teal); }
+.purple-text { color: var(--primary-purple); }
+.btn-purple { background-color: var(--primary-purple); color: var(--white); }
+.btn-lime { background-color: var(--button-lime); color: black; }
+.btn-white { background-color: var(--white); color: black; }
+
+/* Hover effect [16] */
+button:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
