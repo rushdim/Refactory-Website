@@ -1,0 +1,364 @@
+/* General resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    
+    
+     
+
+    font-family: sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4; /* Light gray background */
+    color: #333;
+}
+
+.about-hero-section {
+    /* Use the URL of your image here */
+    background-image: url(''); 
+    background-size: cover;          /* Ensures the image covers the entire area */
+    background-position: center 20%; /* Centers the image content well */
+    height: 70vh;                    /* Sets the height of the section */
+    display: flex;                   
+    align-items: flex-end;         /* Aligns content to the bottom of the section */
+    justify-content: flex-start;   /* Aligns content to the left */
+    position: relative;
+    color: white;
+}
+
+/* Add a subtle gradient overlay to make the white text readable */
+.about-hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* A gradient from dark at the bottom to transparent at the top */
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.2));
+}
+
+.hero-content {
+    position: relative; /* Brings text above the gradient overlay */
+    padding: 40px 50px; /* Space around the text at the bottom left */
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* --- Styling for content that might appear below the hero section --- */
+.rest-of-page {
+    padding: 50px 0;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+
+/* Responsive adjustment for smaller screens */
+@media (max-width: 768px) {
+    .hero-content {
+        padding: 20px 20px;
+    }
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    .hero-content p {
+        font-size: 1rem;
+    }
+}
+    
+
+
+.content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 50px; /* Adjust padding for desktop view */
+}
+
+/* Breadcrumb Styling */
+.breadcrumb p {
+    font-size: 0.9rem;
+    color: #6a1b9a; /* Purple text color */
+    margin-bottom: 20px;
+}
+
+/* Two-column grid layout */
+.story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 40px; /* Space between the text and image */
+    align-items: flex-start; /* Align content to the top */
+}
+
+/* Text Column Styling */
+.text-column h1 {
+    color: #6a1b9a; /* Main heading color */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.text-column p {
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+/* Image Column Styling */
+.image-column img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px; /* Optional: adds subtle rounded corners */
+}
+
+/* Connect Button Styling (The yellowish-green button) */
+.connect-button {
+    display: inline-block;
+    background-color: #cddc39; /* The lime/chartreuse color */
+    color: #333;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.connect-button:hover {
+    background-color: #afc028; /* Slightly darker hover state */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .story-grid {
+        grid-template-columns: 1fr; /* Stacks columns vertically on mobile */
+    }
+
+    .content-wrapper {
+        padding: 0 20px;
+    }
+}
+
+
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Space between the cards */
+    padding: 50px 20px;
+    flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+}
+
+.feature-card {
+    background: #fff; /* White background for the card */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow from the image */
+    width: 100%;
+    max-width: 380px; /* Max width matching typical card size */
+    overflow: hidden; /* Ensures image corners are clipped by card radius */
+    display: flex;
+    flex-direction: column;
+}
+
+.card-image-wrapper img {
+    width: 100%;
+    height: 200px; /* Fixed height for consistent image size */
+    object-fit: cover; /* Ensures images cover the area without stretching */
+    display: block;
+}
+
+.card-content {
+    padding: 25px;
+    flex-grow: 1; /* Ensures content fills remaining space if text length differs */
+}
+
+.card-header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card-content h2 {
+    font-size: 1.25rem;
+    color: #444; /* Dark gray text color */
+}
+
+.card-content p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #666;
+}
+
+/* Styling for the teal circular icons */
+.icon-circle {
+    background-color: #00acc1; /* The vibrant teal color */
+    color: white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 172, 193, 0.5);
+}
+
+
+
+
+/* Main Section Styling */
+.pathway-section {
+    background-color: #0c1f48; /* The main dark blue background */
+    padding: 60px 0 100px;
+    color: white;
+}
+
+.content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Section Header Styling */
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    color: #a0aec0; /* Lighter gray text */
+    font-size: 1rem;
+}
+
+/* Cards Grid Layout */
+.cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 0; /* Cards are very close together in the image */
+    flex-wrap: wrap;
+}
+
+.card {
+    padding: 40px 30px;
+    position: relative;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Card Specific Colors and Shapes */
+.card-purple {
+    background-color: #805ad5;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.card-dark-purple {
+    background-color: #6a1b9a;
+}
+
+.card-teal {
+    background-color: #00acc1;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.card-content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.card-content p {
+    color: #101010;
+    margin-bottom: 25px;
+    font-size: 0.9rem;
+}
+
+/* Buttons Styling */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.btn-yellow {
+    background-color: #ffeb3b; /* The bright yellow button color */
+    color: #333;
+}
+
+.btn-white {
+    background-color: #fff;
+    color: #00acc1; /* Teal text color */
+}
+
+/* Connector Icons (+ and →) */
+.connector-icon {
+    position: absolute;
+    right: -15px; /* Half of the icon width to overlap the next card */
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: white;
+    color: #6a1b9a; /* Purple color */
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.card-teal .connector-icon {
+    display: none; /* Hide the main connector on the last card */
+}
+
+/* Subtle navigation icons on the right of the teal card */
+.nav-icons {
+    position: absolute;
+    right: -20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.nav-circle {
+    background-color: #fff;
+    color: #00acc1;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}

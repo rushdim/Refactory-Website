@@ -14,6 +14,113 @@ body {
     line-height: 1.6;
 }
 
+/* Ensure the parent nav item stays in line */
+.nav-links > li {
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 10px 15px;
+}
+
+/* Make the arrow a specific target for hovering */
+.arrow-trigger {
+    cursor: pointer;
+    padding: 0 5px;
+    margin-left: 5px;
+    position: relative; /* Allows menu to position relative to the arrow */
+}
+
+/* Hide the menu by default */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%; /* Positions menu below the arrow */
+    left: 0;
+    background-color: #ffffff;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    list-style: none;
+    min-width: 180px;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+/* 1. MINIMIZE SPACE: Reduce padding on each nav item */
+.nav-links li {
+    padding: 10px 8px; /* Reduced from 15px to 8px to bring links closer */
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+#navbar .nav-links li a {
+    text-decoration: none; /* Removes the default browser underline */
+    color: inherit;        /* Ensures the link color matches its parent 'li' color */
+}
+
+
+/* 2. MATCH BACKGROUND: Set dropdown background to match navbar */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    /* Change this hex code to match your specific navbar background color */
+    background-color: #ffffff; 
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    min-width: 180px;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+/* Ensure the links inside the dropdown don't have extra margins */
+.dropdown-menu li {
+    padding: 0; 
+    width: 100%;
+}
+
+.dropdown-menu li a {
+    padding: 10px 20px;
+    display: block;
+    text-decoration: none;
+    color: inherit; /* Keeps the text color consistent */
+}
+
+
+/* Show the menu ONLY when the arrow is hovered */
+.arrow-trigger:hover .dropdown-menu {
+    display: block;
+}
+
+/* Style the links inside the menu */
+.dropdown-menu li a {
+    color: #333;
+    padding: 8px 20px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #f5f5f5;
+    color: #6a1b9a; /* Theme purple color */
+}
+/* Prevent the nav item and its arrow from breaking into two lines */
+.nav-links > li {
+    white-space: nowrap; /* Ensures text and arrow stay on one line */
+    display: flex;       /* Aligns text and arrow horizontally */
+    align-items: center; /* Centers arrow vertically with the text */
+}
+
+/* Ensure the arrow trigger has its own positioning */
+.arrow-trigger {
+    cursor: pointer;
+    display: inline-block;
+    margin-left: 5px;   /* Adds a small gap between 'Us' and the arrow */
+    position: relative;
+}
+
+
 /* Navbar Layout using Flexbox [5, 14] */
 #navbar {
     display: flex;
@@ -21,12 +128,14 @@ body {
     align-items: center;
     padding: 10px 50px;
     background: var(--white);
+    text-decoration: none;
 }
 
 .nav-links {
     display: flex;
     list-style: none;
     gap: 20px;
+    text-decoration: none;
 }
 
 .search-btn {
